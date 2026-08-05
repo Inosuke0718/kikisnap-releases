@@ -1,2 +1,4 @@
 KikiSnapCert.pfx
 *.msix
+*.exe
+.DS_Store
